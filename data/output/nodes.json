@@ -1,0 +1,3001 @@
+[
+  {
+    "node_type": "Person",
+    "id": "PER-C749BDCA",
+    "full_name": "Patrick Sanchez",
+    "age": 35,
+    "country": "DZ",
+    "employment": "Self-employed",
+    "risk_score": 0.939,
+    "account_ids": [
+      "ACC-E53B74CC"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-18B729C2",
+    "full_name": "Megan Mcclain",
+    "age": 75,
+    "country": "CU",
+    "employment": "Retired",
+    "risk_score": 1.0,
+    "account_ids": [
+      "ACC-2BFBA958",
+      "ACC-A8C32967",
+      "ACC-286F6288"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-232D8082",
+    "full_name": "Amanda Davis",
+    "age": 31,
+    "country": "BT",
+    "employment": "Self-employed",
+    "risk_score": 0.722,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8A0F2F3E",
+    "full_name": "Alyssa Gonzalez",
+    "age": 59,
+    "country": "HT",
+    "employment": "Student",
+    "risk_score": 0.027,
+    "account_ids": [
+      "ACC-53CCEFB9"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-95C944F0",
+    "full_name": "Jennifer Cole",
+    "age": 69,
+    "country": "CF",
+    "employment": "Unknown",
+    "risk_score": 0.22,
+    "account_ids": [
+      "ACC-E624F45F",
+      "ACC-8992724D",
+      "ACC-C71F31D0"
+    ],
+    "is_pep": true
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-522A28DB",
+    "full_name": "Abigail Shaffer",
+    "age": 39,
+    "country": "IT",
+    "employment": "Unemployed",
+    "risk_score": 0.806,
+    "account_ids": [
+      "ACC-A5E1A2C0"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-14AD61D8",
+    "full_name": "Donald Lewis",
+    "age": 23,
+    "country": "MC",
+    "employment": "Director",
+    "risk_score": 0.957,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-7D94AC08",
+    "full_name": "James Howard",
+    "age": 69,
+    "country": "LU",
+    "employment": "Employed",
+    "risk_score": 0.847,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-B80C36A6",
+    "full_name": "Renee Blair",
+    "age": 42,
+    "country": "LY",
+    "employment": "Employed",
+    "risk_score": 0.936,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-C76BA2F6",
+    "full_name": "Thomas Miller",
+    "age": 73,
+    "country": "SO",
+    "employment": "Unemployed",
+    "risk_score": 1.0,
+    "account_ids": [
+      "ACC-5A9692B0"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-0DD57AE4",
+    "full_name": "Lisa Hensley",
+    "age": 32,
+    "country": "KE",
+    "employment": "Unknown",
+    "risk_score": 1.0,
+    "account_ids": [
+      "ACC-3EF06AA5"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-0451DE10",
+    "full_name": "Benjamin Stanley",
+    "age": 24,
+    "country": "TR",
+    "employment": "Director",
+    "risk_score": 0.08,
+    "account_ids": [
+      "ACC-FEF83A3A"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9534B907",
+    "full_name": "Dr. Sharon James",
+    "age": 41,
+    "country": "JP",
+    "employment": "Unemployed",
+    "risk_score": 0.636,
+    "account_ids": [
+      "ACC-A07E4433"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-3A7C9358",
+    "full_name": "Holly Wood",
+    "age": 59,
+    "country": "PH",
+    "employment": "Employed",
+    "risk_score": 0.267,
+    "account_ids": [
+      "ACC-820C05DE",
+      "ACC-BCC28A4D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-5600FB17",
+    "full_name": "Mia Sutton",
+    "age": 28,
+    "country": "GE",
+    "employment": "Director",
+    "risk_score": 0.171,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-87BCCC54",
+    "full_name": "Carolyn Daniel",
+    "age": 53,
+    "country": "BN",
+    "employment": "Self-employed",
+    "risk_score": 0.99,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-B669AD4B",
+    "full_name": "Devin Schaefer",
+    "age": 32,
+    "country": "DK",
+    "employment": "Unknown",
+    "risk_score": 0.843,
+    "account_ids": [
+      "ACC-D121C702",
+      "ACC-C0B86DA8",
+      "ACC-7D3F7AFF"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-2130ABEA",
+    "full_name": "Melinda Cameron",
+    "age": 31,
+    "country": "FM",
+    "employment": "Retired",
+    "risk_score": 0.315,
+    "account_ids": [
+      "ACC-8F6C2D4C",
+      "ACC-4B8A2BF5"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F3DE4602",
+    "full_name": "Andrew Stewart",
+    "age": 43,
+    "country": "BG",
+    "employment": "Student",
+    "risk_score": 0.315,
+    "account_ids": [
+      "ACC-106BFCBA"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-C4246535",
+    "full_name": "Thomas Bradley",
+    "age": 53,
+    "country": "IQ",
+    "employment": "Retired",
+    "risk_score": 0.265,
+    "account_ids": [
+      "ACC-947AEFB2",
+      "ACC-24B73512",
+      "ACC-1F1FF9E9"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F4B8BF5A",
+    "full_name": "Matthew Foster",
+    "age": 43,
+    "country": "VC",
+    "employment": "Unemployed",
+    "risk_score": 0.585,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-071484D0",
+    "full_name": "Derek Wright",
+    "age": 23,
+    "country": "BA",
+    "employment": "Unknown",
+    "risk_score": 0.998,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9951A255",
+    "full_name": "Nicole Patterson",
+    "age": 68,
+    "country": "TJ",
+    "employment": "Student",
+    "risk_score": 0.11,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-A5FD3195",
+    "full_name": "Daniel Bright",
+    "age": 47,
+    "country": "TV",
+    "employment": "Retired",
+    "risk_score": 0.064,
+    "account_ids": [
+      "ACC-1FC87D47",
+      "ACC-FAB17005"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-35EC260F",
+    "full_name": "Peter Callahan Jr.",
+    "age": 61,
+    "country": "SE",
+    "employment": "Student",
+    "risk_score": 0.553,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-17C85EC1",
+    "full_name": "Jennifer Brown",
+    "age": 67,
+    "country": "DJ",
+    "employment": "Student",
+    "risk_score": 0.885,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-60C20957",
+    "full_name": "Julie King",
+    "age": 18,
+    "country": "MU",
+    "employment": "Student",
+    "risk_score": 0.294,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-73633E7F",
+    "full_name": "Alexandra Le",
+    "age": 29,
+    "country": "TG",
+    "employment": "Retired",
+    "risk_score": 0.263,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-B1245A1D",
+    "full_name": "Nicole Mack",
+    "age": 58,
+    "country": "KZ",
+    "employment": "Retired",
+    "risk_score": 0.871,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F5965E8A",
+    "full_name": "Jeffrey Chavez",
+    "age": 52,
+    "country": "LV",
+    "employment": "Unknown",
+    "risk_score": 0.153,
+    "account_ids": [
+      "ACC-9F1AC205"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-11C1C099",
+    "full_name": "Deborah Mason",
+    "age": 49,
+    "country": "WS",
+    "employment": "Employed",
+    "risk_score": 0.918,
+    "account_ids": [
+      "ACC-F300FBCC"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-344B20E3",
+    "full_name": "Ashley Garrett",
+    "age": 69,
+    "country": "EE",
+    "employment": "Unemployed",
+    "risk_score": 0.363,
+    "account_ids": [
+      "ACC-6F461622",
+      "ACC-C9140942",
+      "ACC-97E8BA63"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-88691DD2",
+    "full_name": "Christina Brooks",
+    "age": 23,
+    "country": "DZ",
+    "employment": "Employed",
+    "risk_score": 0.241,
+    "account_ids": [
+      "ACC-5417F4F4",
+      "ACC-6FD8D193",
+      "ACC-FEA25DB3"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9A421199",
+    "full_name": "Paula Moreno",
+    "age": 52,
+    "country": "DK",
+    "employment": "Unknown",
+    "risk_score": 0.816,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-1B632542",
+    "full_name": "Katherine Rodriguez",
+    "age": 28,
+    "country": "AD",
+    "employment": "Unemployed",
+    "risk_score": 0.66,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-EAC84755",
+    "full_name": "Sandra Parker",
+    "age": 77,
+    "country": "ML",
+    "employment": "Retired",
+    "risk_score": 0.607,
+    "account_ids": [
+      "ACC-8A450C35"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-ADEDC595",
+    "full_name": "Keith Miller",
+    "age": 43,
+    "country": "BG",
+    "employment": "Student",
+    "risk_score": 0.69,
+    "account_ids": [
+      "ACC-30CD2F28",
+      "ACC-3287EFD5",
+      "ACC-0A68A58A",
+      "ACC-556167DE"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-5CEF20AC",
+    "full_name": "Mr. Philip Cannon",
+    "age": 25,
+    "country": "ES",
+    "employment": "Self-employed",
+    "risk_score": 0.438,
+    "account_ids": [
+      "ACC-551348ED",
+      "ACC-E84F7EFF",
+      "ACC-E4DFB54C"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-D9B15AAC",
+    "full_name": "Theresa Martin",
+    "age": 32,
+    "country": "CN",
+    "employment": "Retired",
+    "risk_score": 0.338,
+    "account_ids": [
+      "ACC-479350E8",
+      "ACC-1FBF6318"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-BB61BE47",
+    "full_name": "Jenny Lewis",
+    "age": 32,
+    "country": "SM",
+    "employment": "Employed",
+    "risk_score": 0.071,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-6E9E9641",
+    "full_name": "Melissa Marquez",
+    "age": 33,
+    "country": "SR",
+    "employment": "Unemployed",
+    "risk_score": 0.86,
+    "account_ids": [
+      "ACC-7AB1FD3C"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8445295A",
+    "full_name": "Marie Kim DDS",
+    "age": 77,
+    "country": "MZ",
+    "employment": "Retired",
+    "risk_score": 0.214,
+    "account_ids": [
+      "ACC-1E10A7FE",
+      "ACC-13A1C0B3",
+      "ACC-D930D46F"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F4ED83D9",
+    "full_name": "Austin Smith",
+    "age": 44,
+    "country": "CL",
+    "employment": "Self-employed",
+    "risk_score": 0.243,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-5012273C",
+    "full_name": "Daniel Jones",
+    "age": 44,
+    "country": "TG",
+    "employment": "Director",
+    "risk_score": 0.659,
+    "account_ids": [
+      "ACC-EFB7A558",
+      "ACC-D7973C21"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-D0FA7FB3",
+    "full_name": "Austin Johnson",
+    "age": 59,
+    "country": "ZM",
+    "employment": "Employed",
+    "risk_score": 0.054,
+    "account_ids": [
+      "ACC-2361BFFF"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-ECCB0A72",
+    "full_name": "David Caldwell",
+    "age": 24,
+    "country": "LS",
+    "employment": "Self-employed",
+    "risk_score": 0.728,
+    "account_ids": [
+      "ACC-EB205BD6",
+      "ACC-45D599CB",
+      "ACC-C9DD5060"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-B623180A",
+    "full_name": "Miranda Khan",
+    "age": 29,
+    "country": "GH",
+    "employment": "Unemployed",
+    "risk_score": 0.536,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-784BCAEF",
+    "full_name": "Richard Aguirre",
+    "age": 69,
+    "country": "TR",
+    "employment": "Unknown",
+    "risk_score": 0.874,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-3A6CF16D",
+    "full_name": "Matthew Gomez",
+    "age": 52,
+    "country": "ET",
+    "employment": "Unknown",
+    "risk_score": 0.098,
+    "account_ids": [
+      "ACC-B7325776"
+    ],
+    "is_pep": true
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9F5A498F",
+    "full_name": "Nicholas Nunez",
+    "age": 33,
+    "country": "NG",
+    "employment": "Self-employed",
+    "risk_score": 0.093,
+    "account_ids": [
+      "ACC-51AB4C22"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-809E71A8",
+    "full_name": "James Morgan",
+    "age": 75,
+    "country": "KH",
+    "employment": "Employed",
+    "risk_score": 0.481,
+    "account_ids": [
+      "ACC-2B78C6F9",
+      "ACC-261A1510",
+      "ACC-37A8539B"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-57A19A01",
+    "full_name": "Connor West",
+    "age": 77,
+    "country": "CD",
+    "employment": "Unknown",
+    "risk_score": 0.002,
+    "account_ids": [
+      "ACC-CC53364C"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-727E139C",
+    "full_name": "Joel Baxter",
+    "age": 64,
+    "country": "NO",
+    "employment": "Unknown",
+    "risk_score": 0.285,
+    "account_ids": [
+      "ACC-49923596",
+      "ACC-2092DBD1",
+      "ACC-C5DA4896",
+      "ACC-5C7DE6F6"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8BC99E63",
+    "full_name": "Scott Pierce",
+    "age": 36,
+    "country": "BO",
+    "employment": "Self-employed",
+    "risk_score": 0.718,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-805B530E",
+    "full_name": "Kimberly Smith",
+    "age": 65,
+    "country": "BE",
+    "employment": "Unemployed",
+    "risk_score": 0.579,
+    "account_ids": [
+      "ACC-931A657D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-30BAE323",
+    "full_name": "Sarah Martin",
+    "age": 72,
+    "country": "BW",
+    "employment": "Retired",
+    "risk_score": 0.584,
+    "account_ids": [
+      "ACC-D6A207D9"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-03017865",
+    "full_name": "Dr. Steven Martin",
+    "age": 29,
+    "country": "RU",
+    "employment": "Employed",
+    "risk_score": 0.961,
+    "account_ids": [
+      "ACC-DAB6F2E1",
+      "ACC-2FF0E2C5"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-87BA4263",
+    "full_name": "Mrs. Rachel Gibson",
+    "age": 25,
+    "country": "AD",
+    "employment": "Retired",
+    "risk_score": 0.675,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-571A9792",
+    "full_name": "Monica Logan",
+    "age": 44,
+    "country": "NO",
+    "employment": "Student",
+    "risk_score": 0.595,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8F5E8C0A",
+    "full_name": "Brittney Phillips",
+    "age": 31,
+    "country": "HR",
+    "employment": "Student",
+    "risk_score": 0.523,
+    "account_ids": [
+      "ACC-8E38331F",
+      "ACC-3E7F09CD",
+      "ACC-8C4B3A75",
+      "ACC-CA8D80D5",
+      "ACC-8987A51C",
+      "ACC-CBE3A00D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-DEBE9385",
+    "full_name": "Kimberly Adkins",
+    "age": 60,
+    "country": "BG",
+    "employment": "Student",
+    "risk_score": 0.239,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-BBA57B8A",
+    "full_name": "John Calhoun",
+    "age": 22,
+    "country": "BG",
+    "employment": "Employed",
+    "risk_score": 0.316,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F62FAD22",
+    "full_name": "Tyler Miller",
+    "age": 22,
+    "country": "SM",
+    "employment": "Retired",
+    "risk_score": 0.998,
+    "account_ids": [
+      "ACC-7733C8B4",
+      "ACC-06B817F1"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-16BE1B42",
+    "full_name": "Barry Hensley",
+    "age": 74,
+    "country": "ER",
+    "employment": "Employed",
+    "risk_score": 0.265,
+    "account_ids": [
+      "ACC-AF615C47"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9B52897E",
+    "full_name": "Steve Sanchez",
+    "age": 71,
+    "country": "NA",
+    "employment": "Retired",
+    "risk_score": 0.37,
+    "account_ids": [
+      "ACC-C4855346"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-4298C639",
+    "full_name": "Bradley Sandoval",
+    "age": 59,
+    "country": "UG",
+    "employment": "Retired",
+    "risk_score": 0.612,
+    "account_ids": [
+      "ACC-51D86CBF"
+    ],
+    "is_pep": true
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8F5F3FC7",
+    "full_name": "Taylor Harris",
+    "age": 60,
+    "country": "TM",
+    "employment": "Employed",
+    "risk_score": 0.817,
+    "account_ids": [
+      "ACC-B5FB088C"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-56AA4C9C",
+    "full_name": "Derek Anderson",
+    "age": 24,
+    "country": "VC",
+    "employment": "Student",
+    "risk_score": 0.134,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-760AE1E8",
+    "full_name": "Eugene Walton",
+    "age": 63,
+    "country": "KH",
+    "employment": "Unemployed",
+    "risk_score": 0.272,
+    "account_ids": [
+      "ACC-7C58482F",
+      "ACC-6FB05785"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-7FBBBB44",
+    "full_name": "Marc Hart",
+    "age": 49,
+    "country": "BN",
+    "employment": "Unemployed",
+    "risk_score": 0.634,
+    "account_ids": [
+      "ACC-F9C9EA72"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-45FEDAE3",
+    "full_name": "Daniel Baker",
+    "age": 45,
+    "country": "BZ",
+    "employment": "Unknown",
+    "risk_score": 0.846,
+    "account_ids": [
+      "ACC-F0D0D98A",
+      "ACC-E39BDB65"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-2355772E",
+    "full_name": "Sherry Wood",
+    "age": 58,
+    "country": "MG",
+    "employment": "Unemployed",
+    "risk_score": 0.004,
+    "account_ids": [
+      "ACC-D57B22A4",
+      "ACC-1174177F"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-44573AA5",
+    "full_name": "Joshua Turner",
+    "age": 53,
+    "country": "DJ",
+    "employment": "Employed",
+    "risk_score": 0.442,
+    "account_ids": [
+      "ACC-C17ADE17",
+      "ACC-C31C1A2D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-34E119FF",
+    "full_name": "Mary Spencer",
+    "age": 27,
+    "country": "TD",
+    "employment": "Retired",
+    "risk_score": 0.945,
+    "account_ids": [
+      "ACC-DDC5CC8D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-7DFC50CB",
+    "full_name": "Shawn Baker",
+    "age": 45,
+    "country": "HR",
+    "employment": "Self-employed",
+    "risk_score": 0.369,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-2F1C4119",
+    "full_name": "Brittney Campbell",
+    "age": 80,
+    "country": "CD",
+    "employment": "Unknown",
+    "risk_score": 0.365,
+    "account_ids": [
+      "ACC-1BB1960B"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-D763F459",
+    "full_name": "Christina Walters",
+    "age": 60,
+    "country": "GE",
+    "employment": "Employed",
+    "risk_score": 0.358,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-AF6FCBFD",
+    "full_name": "Danielle Odonnell",
+    "age": 80,
+    "country": "IN",
+    "employment": "Retired",
+    "risk_score": 0.56,
+    "account_ids": [
+      "ACC-81DF2A6F",
+      "ACC-2C71C9D0"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-26059126",
+    "full_name": "Jeff Hill",
+    "age": 28,
+    "country": "BF",
+    "employment": "Unknown",
+    "risk_score": 0.926,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-04BDF78B",
+    "full_name": "Carlos Whitney",
+    "age": 65,
+    "country": "AD",
+    "employment": "Unemployed",
+    "risk_score": 1.0,
+    "account_ids": [
+      "ACC-D14F518A"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-9C65EC1B",
+    "full_name": "Kristen Patterson",
+    "age": 65,
+    "country": "DK",
+    "employment": "Unknown",
+    "risk_score": 0.412,
+    "account_ids": [
+      "ACC-413B2E82",
+      "ACC-97BA65C0"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-E94FDE72",
+    "full_name": "Tony Vazquez",
+    "age": 42,
+    "country": "AG",
+    "employment": "Unknown",
+    "risk_score": 0.159,
+    "account_ids": [
+      "ACC-3B3C9923"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-3F48E1A5",
+    "full_name": "Sandra Aguilar",
+    "age": 76,
+    "country": "CZ",
+    "employment": "Director",
+    "risk_score": 0.471,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-1E09C284",
+    "full_name": "Andrew Diaz",
+    "age": 32,
+    "country": "CY",
+    "employment": "Employed",
+    "risk_score": 0.821,
+    "account_ids": [
+      "ACC-FE758AE3"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-F8B7B87A",
+    "full_name": "Christine Wright",
+    "age": 22,
+    "country": "BB",
+    "employment": "Unknown",
+    "risk_score": 0.398,
+    "account_ids": [],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-C86CFF67",
+    "full_name": "Justin Baxter",
+    "age": 80,
+    "country": "CA",
+    "employment": "Unknown",
+    "risk_score": 0.641,
+    "account_ids": [
+      "ACC-CCACC53F"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-D8DB14BE",
+    "full_name": "Tammy Young",
+    "age": 80,
+    "country": "VN",
+    "employment": "Unemployed",
+    "risk_score": 0.939,
+    "account_ids": [
+      "ACC-6F7E6382",
+      "ACC-4A39B761"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-4215F27A",
+    "full_name": "Rita Keith",
+    "age": 24,
+    "country": "DK",
+    "employment": "Retired",
+    "risk_score": 0.963,
+    "account_ids": [
+      "ACC-5D74DB0D"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-83291805",
+    "full_name": "Tim Patton",
+    "age": 56,
+    "country": "AR",
+    "employment": "Retired",
+    "risk_score": 0.729,
+    "account_ids": [
+      "ACC-4DE508EC"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Person",
+    "id": "PER-8A751D79",
+    "full_name": "Sharon Cochran",
+    "age": 20,
+    "country": "NG",
+    "employment": "Student",
+    "risk_score": 0.9,
+    "account_ids": [
+      "ACC-AF5B6F7B",
+      "ACC-5A6A64FE",
+      "ACC-0C0854B1"
+    ],
+    "is_pep": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-8AA83924",
+    "name": "Cobb Inc",
+    "country": "IQ",
+    "offshore_flag": false,
+    "risk_score": 0.423,
+    "account_ids": [],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-ECFF3333",
+    "name": "Garrison and Sons",
+    "country": "MU",
+    "offshore_flag": false,
+    "risk_score": 0.476,
+    "account_ids": [
+      "ACC-A7C83B6D",
+      "ACC-38CD134B"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-6BF94D64",
+    "name": "Bailey-Hoover",
+    "country": "FR",
+    "offshore_flag": false,
+    "risk_score": 0.179,
+    "account_ids": [
+      "ACC-8442A36C",
+      "ACC-FC32D7EA"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-1E22E326",
+    "name": "Johnson and Sons",
+    "country": "GT",
+    "offshore_flag": false,
+    "risk_score": 0.48,
+    "account_ids": [
+      "ACC-C1A07F3F"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-D0BC8947",
+    "name": "Ramirez-Jones",
+    "country": "MZ",
+    "offshore_flag": false,
+    "risk_score": 0.349,
+    "account_ids": [
+      "ACC-986AB841"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-E7D60419",
+    "name": "May-Ross",
+    "country": "IT",
+    "offshore_flag": false,
+    "risk_score": 0.15,
+    "account_ids": [
+      "ACC-4F09A608",
+      "ACC-385C65DE",
+      "ACC-FB27090F",
+      "ACC-1616F456"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-62E5F0A6",
+    "name": "Crosby-Wilson",
+    "country": "SO",
+    "offshore_flag": false,
+    "risk_score": 0.303,
+    "account_ids": [
+      "ACC-D4812429"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-37D82B82",
+    "name": "Carpenter LLC",
+    "country": "IL",
+    "offshore_flag": false,
+    "risk_score": 0.23,
+    "account_ids": [
+      "ACC-8B886885",
+      "ACC-EBF85A46",
+      "ACC-C28F4A6E"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-891E1270",
+    "name": "Carlson LLC",
+    "country": "AZ",
+    "offshore_flag": false,
+    "risk_score": 0.322,
+    "account_ids": [
+      "ACC-10B28A27"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-4091F43D",
+    "name": "Graham-Joyce",
+    "country": "ZA",
+    "offshore_flag": false,
+    "risk_score": 0.366,
+    "account_ids": [
+      "ACC-F1328DFC",
+      "ACC-E2C324F5",
+      "ACC-F57940E6"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-7F189788",
+    "name": "Lam-Lee",
+    "country": "CI",
+    "offshore_flag": false,
+    "risk_score": 0.399,
+    "account_ids": [],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-E5740CEB",
+    "name": "Graham, Meyer and Drake",
+    "country": "BD",
+    "offshore_flag": false,
+    "risk_score": 0.328,
+    "account_ids": [
+      "ACC-83FE38F9"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-0F689577",
+    "name": "Bentley, Mclaughlin and Gonzalez",
+    "country": "LA",
+    "offshore_flag": false,
+    "risk_score": 0.433,
+    "account_ids": [
+      "ACC-5B3E53C1",
+      "ACC-F7705F97"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-CF8051B6",
+    "name": "Rush LLC",
+    "country": "NR",
+    "offshore_flag": false,
+    "risk_score": 0.184,
+    "account_ids": [
+      "ACC-20EC67FF",
+      "ACC-19632E8F"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-28FC63E5",
+    "name": "Alvarado-Martinez",
+    "country": "VU",
+    "offshore_flag": false,
+    "risk_score": 0.343,
+    "account_ids": [],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-7E412383",
+    "name": "Parker, Ortiz and Powell",
+    "country": "KG",
+    "offshore_flag": false,
+    "risk_score": 0.277,
+    "account_ids": [
+      "ACC-729DC77F"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-1C74EC84",
+    "name": "Martinez, Fisher and Bentley",
+    "country": "KE",
+    "offshore_flag": false,
+    "risk_score": 0.304,
+    "account_ids": [],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-19424CC1",
+    "name": "Orr, Gilbert and Turner",
+    "country": "GD",
+    "offshore_flag": false,
+    "risk_score": 0.484,
+    "account_ids": [
+      "ACC-2A946E99"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-C24BF536",
+    "name": "Torres and Sons",
+    "country": "SY",
+    "offshore_flag": false,
+    "risk_score": 0.364,
+    "account_ids": [
+      "ACC-81DCD101"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-C991BE89",
+    "name": "Lawson, Morris and Ramos",
+    "country": "NR",
+    "offshore_flag": false,
+    "risk_score": 0.366,
+    "account_ids": [
+      "ACC-4373A415"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-29B9BB02",
+    "name": "Dixon Ltd",
+    "country": "GQ",
+    "offshore_flag": false,
+    "risk_score": 0.137,
+    "account_ids": [
+      "ACC-6584AB54",
+      "ACC-C49D2A72"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-7379802D",
+    "name": "Miller, Robertson and Schultz",
+    "country": "DO",
+    "offshore_flag": false,
+    "risk_score": 0.194,
+    "account_ids": [
+      "ACC-A6C8372F",
+      "ACC-E8296C2C"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-FE8FCEA7",
+    "name": "Cardenas and Sons",
+    "country": "LT",
+    "offshore_flag": false,
+    "risk_score": 0.423,
+    "account_ids": [
+      "ACC-A3BEA0B7"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-20B864E8",
+    "name": "Walker-Gonzalez",
+    "country": "GQ",
+    "offshore_flag": false,
+    "risk_score": 0.118,
+    "account_ids": [],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Company",
+    "id": "COM-FBCE0C15",
+    "name": "Sanchez Group",
+    "country": "AR",
+    "offshore_flag": false,
+    "risk_score": 0.345,
+    "account_ids": [
+      "ACC-A769A0D4",
+      "ACC-A1A0BE45"
+    ],
+    "shell_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-10B28A27",
+    "iban": "GB22TYCO69367632016328",
+    "owner_id": "COM-891E1270",
+    "owner_type": "company",
+    "balance": 314919.71,
+    "currency": "EUR",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A7C83B6D",
+    "iban": "GB40OBRH17278895798687",
+    "owner_id": "COM-ECFF3333",
+    "owner_type": "company",
+    "balance": 122067.82,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-4DE508EC",
+    "iban": "GB34FXPO43487347143455",
+    "owner_id": "PER-83291805",
+    "owner_type": "person",
+    "balance": 385046.09,
+    "currency": "EUR",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F1328DFC",
+    "iban": "GB08RCEE36231665876036",
+    "owner_id": "COM-4091F43D",
+    "owner_type": "company",
+    "balance": 478987.22,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8E38331F",
+    "iban": "GB07MYSW09670546688937",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 424183.34,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8F6C2D4C",
+    "iban": "GB98HINP06562729806990",
+    "owner_id": "PER-2130ABEA",
+    "owner_type": "person",
+    "balance": 493947.44,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-7AB1FD3C",
+    "iban": "GB43CUNE72046537556464",
+    "owner_id": "PER-6E9E9641",
+    "owner_type": "person",
+    "balance": 306364.9,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A769A0D4",
+    "iban": "GB42CPAX80531003309232",
+    "owner_id": "COM-FBCE0C15",
+    "owner_type": "company",
+    "balance": 273981.19,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-4F09A608",
+    "iban": "GB23PVDS37452991241904",
+    "owner_id": "COM-E7D60419",
+    "owner_type": "company",
+    "balance": 375913.22,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8A450C35",
+    "iban": "GB59SVMM31931491905865",
+    "owner_id": "PER-EAC84755",
+    "owner_type": "person",
+    "balance": 313411.54,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-DAB6F2E1",
+    "iban": "GB20CQUK06716572628498",
+    "owner_id": "PER-03017865",
+    "owner_type": "person",
+    "balance": 135930.38,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A1A0BE45",
+    "iban": "GB10YPON94531473799650",
+    "owner_id": "COM-FBCE0C15",
+    "owner_type": "company",
+    "balance": 115707.61,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-947AEFB2",
+    "iban": "GB69PKFP35454948083136",
+    "owner_id": "PER-C4246535",
+    "owner_type": "person",
+    "balance": 203858.92,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-3E7F09CD",
+    "iban": "GB92PRYH77701436349578",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 210129.74,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-AF5B6F7B",
+    "iban": "GB26QLNX85574443135182",
+    "owner_id": "PER-8A751D79",
+    "owner_type": "person",
+    "balance": 287887.6,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E53B74CC",
+    "iban": "GB64GGXP49894134352408",
+    "owner_id": "PER-C749BDCA",
+    "owner_type": "person",
+    "balance": 195054.33,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-7C58482F",
+    "iban": "GB33EIBB84271094777520",
+    "owner_id": "PER-760AE1E8",
+    "owner_type": "person",
+    "balance": 301665.97,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-7733C8B4",
+    "iban": "GB51IPDC67190229413186",
+    "owner_id": "PER-F62FAD22",
+    "owner_type": "person",
+    "balance": 14609.51,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-CCACC53F",
+    "iban": "GB78TTZT38677496499091",
+    "owner_id": "PER-C86CFF67",
+    "owner_type": "person",
+    "balance": 82605.86,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D121C702",
+    "iban": "GB75YGUG41232812067974",
+    "owner_id": "PER-B669AD4B",
+    "owner_type": "person",
+    "balance": 453473.74,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C17ADE17",
+    "iban": "GB27BHJW47134936183242",
+    "owner_id": "PER-44573AA5",
+    "owner_type": "person",
+    "balance": 214363.52,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1FC87D47",
+    "iban": "GB40CBFZ49947174648877",
+    "owner_id": "PER-A5FD3195",
+    "owner_type": "person",
+    "balance": 105908.98,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-EFB7A558",
+    "iban": "GB25CTBN59401399049027",
+    "owner_id": "PER-5012273C",
+    "owner_type": "person",
+    "balance": 376029.71,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5417F4F4",
+    "iban": "GB94QUOI29671756551256",
+    "owner_id": "PER-88691DD2",
+    "owner_type": "person",
+    "balance": 374537.23,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2361BFFF",
+    "iban": "GB04WPJV68071545168087",
+    "owner_id": "PER-D0FA7FB3",
+    "owner_type": "person",
+    "balance": 478647.07,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D4812429",
+    "iban": "GB68NBGQ59770348247710",
+    "owner_id": "COM-62E5F0A6",
+    "owner_type": "company",
+    "balance": 419630.5,
+    "currency": "USD",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-24B73512",
+    "iban": "GB30UTZH24808613171274",
+    "owner_id": "PER-C4246535",
+    "owner_type": "person",
+    "balance": 57283.28,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8C4B3A75",
+    "iban": "GB74QWIN77378263982146",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 83977.79,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-385C65DE",
+    "iban": "GB20KZQI04499727875588",
+    "owner_id": "COM-E7D60419",
+    "owner_type": "company",
+    "balance": 81966.53,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-820C05DE",
+    "iban": "GB72MOKG39636057662702",
+    "owner_id": "PER-3A7C9358",
+    "owner_type": "person",
+    "balance": 287940.78,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2B78C6F9",
+    "iban": "GB58QSKD71870262174596",
+    "owner_id": "PER-809E71A8",
+    "owner_type": "person",
+    "balance": 296089.72,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-6F461622",
+    "iban": "GB81UCKV86578091343161",
+    "owner_id": "PER-344B20E3",
+    "owner_type": "person",
+    "balance": 425161.59,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-20EC67FF",
+    "iban": "GB52YUWD72400504556238",
+    "owner_id": "COM-CF8051B6",
+    "owner_type": "company",
+    "balance": 391339.41,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-6FB05785",
+    "iban": "GB14NSVZ22219693792374",
+    "owner_id": "PER-760AE1E8",
+    "owner_type": "person",
+    "balance": 253029.8,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2BFBA958",
+    "iban": "GB60OIVA74821759464743",
+    "owner_id": "PER-18B729C2",
+    "owner_type": "person",
+    "balance": 52858.88,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-3B3C9923",
+    "iban": "GB16MPDH69594406409097",
+    "owner_id": "PER-E94FDE72",
+    "owner_type": "person",
+    "balance": 76580.28,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C1A07F3F",
+    "iban": "GB63JYZH95339421047095",
+    "owner_id": "COM-1E22E326",
+    "owner_type": "company",
+    "balance": 307994.59,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E2C324F5",
+    "iban": "GB07XECJ56232858842474",
+    "owner_id": "COM-4091F43D",
+    "owner_type": "company",
+    "balance": 365540.0,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1E10A7FE",
+    "iban": "GB93XKZD71236851604817",
+    "owner_id": "PER-8445295A",
+    "owner_type": "person",
+    "balance": 43422.78,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C9140942",
+    "iban": "GB56LVXV49651370985931",
+    "owner_id": "PER-344B20E3",
+    "owner_type": "person",
+    "balance": 334127.42,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-53CCEFB9",
+    "iban": "GB26UOWJ61200471138267",
+    "owner_id": "PER-8A0F2F3E",
+    "owner_type": "person",
+    "balance": 243826.21,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5B3E53C1",
+    "iban": "GB34LVXW86926179640537",
+    "owner_id": "COM-0F689577",
+    "owner_type": "company",
+    "balance": 298117.89,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D57B22A4",
+    "iban": "GB60OHLD58506431713900",
+    "owner_id": "PER-2355772E",
+    "owner_type": "person",
+    "balance": 42897.92,
+    "currency": "USD",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-49923596",
+    "iban": "GB34ZKHE93183933529042",
+    "owner_id": "PER-727E139C",
+    "owner_type": "person",
+    "balance": 345335.61,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-38CD134B",
+    "iban": "GB60ERIZ21020539502402",
+    "owner_id": "COM-ECFF3333",
+    "owner_type": "company",
+    "balance": 46617.37,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-CC53364C",
+    "iban": "GB95XNQD17758917839084",
+    "owner_id": "PER-57A19A01",
+    "owner_type": "person",
+    "balance": 290819.64,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F0D0D98A",
+    "iban": "GB95OUAB76617711592124",
+    "owner_id": "PER-45FEDAE3",
+    "owner_type": "person",
+    "balance": 372993.12,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-EB205BD6",
+    "iban": "GB72TUSR56984789611836",
+    "owner_id": "PER-ECCB0A72",
+    "owner_type": "person",
+    "balance": 125776.7,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8442A36C",
+    "iban": "GB60OHNK76615654527111",
+    "owner_id": "COM-6BF94D64",
+    "owner_type": "company",
+    "balance": 267978.4,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FAB17005",
+    "iban": "GB21CNDX52809885165604",
+    "owner_id": "PER-A5FD3195",
+    "owner_type": "person",
+    "balance": 138322.16,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8B886885",
+    "iban": "GB51TJLD98327315851493",
+    "owner_id": "COM-37D82B82",
+    "owner_type": "company",
+    "balance": 50353.0,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-551348ED",
+    "iban": "GB58ZNRY99809402445502",
+    "owner_id": "PER-5CEF20AC",
+    "owner_type": "person",
+    "balance": 7172.77,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C0B86DA8",
+    "iban": "GB20ESVM12018366752545",
+    "owner_id": "PER-B669AD4B",
+    "owner_type": "person",
+    "balance": 276724.15,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-7D3F7AFF",
+    "iban": "GB35YSTC02290147679764",
+    "owner_id": "PER-B669AD4B",
+    "owner_type": "person",
+    "balance": 51383.56,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-DDC5CC8D",
+    "iban": "GB52GYQD56149784036900",
+    "owner_id": "PER-34E119FF",
+    "owner_type": "person",
+    "balance": 170418.9,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-6FD8D193",
+    "iban": "GB75GJGY24451076226838",
+    "owner_id": "PER-88691DD2",
+    "owner_type": "person",
+    "balance": 411075.61,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-06B817F1",
+    "iban": "GB21RVZL16060715969664",
+    "owner_id": "PER-F62FAD22",
+    "owner_type": "person",
+    "balance": 26899.18,
+    "currency": "EUR",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-19632E8F",
+    "iban": "GB30DMAK29751613696816",
+    "owner_id": "COM-CF8051B6",
+    "owner_type": "company",
+    "balance": 496959.67,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1174177F",
+    "iban": "GB47JXKH52181883552312",
+    "owner_id": "PER-2355772E",
+    "owner_type": "person",
+    "balance": 395391.34,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F57940E6",
+    "iban": "GB22IGFT21277997995527",
+    "owner_id": "COM-4091F43D",
+    "owner_type": "company",
+    "balance": 221416.23,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-931A657D",
+    "iban": "GB51CPOU44905814770054",
+    "owner_id": "PER-805B530E",
+    "owner_type": "person",
+    "balance": 304854.49,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A07E4433",
+    "iban": "GB37CUCT98679807935978",
+    "owner_id": "PER-9534B907",
+    "owner_type": "person",
+    "balance": 105591.5,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-3EF06AA5",
+    "iban": "GB11EBOD51820377889255",
+    "owner_id": "PER-0DD57AE4",
+    "owner_type": "person",
+    "balance": 37624.93,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2092DBD1",
+    "iban": "GB56JMNY59051518644925",
+    "owner_id": "PER-727E139C",
+    "owner_type": "person",
+    "balance": 145700.52,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-30CD2F28",
+    "iban": "GB84CSVE54629148652816",
+    "owner_id": "PER-ADEDC595",
+    "owner_type": "person",
+    "balance": 227070.26,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-9F1AC205",
+    "iban": "GB61QLAL42357332214188",
+    "owner_id": "PER-F5965E8A",
+    "owner_type": "person",
+    "balance": 312566.5,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F7705F97",
+    "iban": "GB45XQBV59296222927065",
+    "owner_id": "COM-0F689577",
+    "owner_type": "company",
+    "balance": 272326.73,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1F1FF9E9",
+    "iban": "GB54VXHO94738347359774",
+    "owner_id": "PER-C4246535",
+    "owner_type": "person",
+    "balance": 35797.78,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-83FE38F9",
+    "iban": "GB27YMQQ62392407581814",
+    "owner_id": "COM-E5740CEB",
+    "owner_type": "company",
+    "balance": 284646.6,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2FF0E2C5",
+    "iban": "GB97CYFI78261375060685",
+    "owner_id": "PER-03017865",
+    "owner_type": "person",
+    "balance": 349896.87,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C4855346",
+    "iban": "GB70HMCL30515220472779",
+    "owner_id": "PER-9B52897E",
+    "owner_type": "person",
+    "balance": 299058.53,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-986AB841",
+    "iban": "GB57ACAI32898614341036",
+    "owner_id": "COM-D0BC8947",
+    "owner_type": "company",
+    "balance": 45754.31,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2A946E99",
+    "iban": "GB72UZTO11798089324609",
+    "owner_id": "COM-19424CC1",
+    "owner_type": "company",
+    "balance": 10470.65,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-729DC77F",
+    "iban": "GB06LHSN21851888880670",
+    "owner_id": "COM-7E412383",
+    "owner_type": "company",
+    "balance": 378158.79,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": true
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-B5FB088C",
+    "iban": "GB52UMLI05153195205852",
+    "owner_id": "PER-8F5F3FC7",
+    "owner_type": "person",
+    "balance": 90826.42,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D6A207D9",
+    "iban": "GB13YVOW72217043030548",
+    "owner_id": "PER-30BAE323",
+    "owner_type": "person",
+    "balance": 45712.08,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C5DA4896",
+    "iban": "GB56MRPI03450541566765",
+    "owner_id": "PER-727E139C",
+    "owner_type": "person",
+    "balance": 428880.77,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5C7DE6F6",
+    "iban": "GB87FPWP58416169284511",
+    "owner_id": "PER-727E139C",
+    "owner_type": "person",
+    "balance": 472602.25,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E624F45F",
+    "iban": "GB90KVJJ79627570596401",
+    "owner_id": "PER-95C944F0",
+    "owner_type": "person",
+    "balance": 161704.57,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-6584AB54",
+    "iban": "GB35VUML82029702135569",
+    "owner_id": "COM-29B9BB02",
+    "owner_type": "company",
+    "balance": 328864.43,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-CA8D80D5",
+    "iban": "GB23BTEV75571928565431",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 180953.5,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-413B2E82",
+    "iban": "GB64AXFP86814473947312",
+    "owner_id": "PER-9C65EC1B",
+    "owner_type": "person",
+    "balance": 133601.41,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-3287EFD5",
+    "iban": "GB21COFW71551884422583",
+    "owner_id": "PER-ADEDC595",
+    "owner_type": "person",
+    "balance": 60800.9,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-81DF2A6F",
+    "iban": "GB62DGZE37058957829114",
+    "owner_id": "PER-AF6FCBFD",
+    "owner_type": "person",
+    "balance": 155443.99,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E39BDB65",
+    "iban": "GB55MWXP86691251778528",
+    "owner_id": "PER-45FEDAE3",
+    "owner_type": "person",
+    "balance": 420718.7,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8987A51C",
+    "iban": "GB76USFY26801824225358",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 77070.17,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E84F7EFF",
+    "iban": "GB36JCIG84249818299229",
+    "owner_id": "PER-5CEF20AC",
+    "owner_type": "person",
+    "balance": 417378.5,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-97E8BA63",
+    "iban": "GB05XTKS00109439690784",
+    "owner_id": "PER-344B20E3",
+    "owner_type": "person",
+    "balance": 95386.12,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-51D86CBF",
+    "iban": "GB55UJPH64710276773592",
+    "owner_id": "PER-4298C639",
+    "owner_type": "person",
+    "balance": 34998.06,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D7973C21",
+    "iban": "GB18KWKX56258815371473",
+    "owner_id": "PER-5012273C",
+    "owner_type": "person",
+    "balance": 410292.68,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FC32D7EA",
+    "iban": "GB57EDBJ69632595327877",
+    "owner_id": "COM-6BF94D64",
+    "owner_type": "company",
+    "balance": 499451.28,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C49D2A72",
+    "iban": "GB44JPAC68733950047974",
+    "owner_id": "COM-29B9BB02",
+    "owner_type": "company",
+    "balance": 172627.46,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-EBF85A46",
+    "iban": "GB96RADN24565060983584",
+    "owner_id": "COM-37D82B82",
+    "owner_type": "company",
+    "balance": 160956.5,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5A6A64FE",
+    "iban": "GB25CMQO84991216558523",
+    "owner_id": "PER-8A751D79",
+    "owner_type": "person",
+    "balance": 428020.89,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A5E1A2C0",
+    "iban": "GB74TQMQ00025787298259",
+    "owner_id": "PER-522A28DB",
+    "owner_type": "person",
+    "balance": 456723.74,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-51AB4C22",
+    "iban": "GB73KFMT49588879470551",
+    "owner_id": "PER-9F5A498F",
+    "owner_type": "person",
+    "balance": 326044.3,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-AF615C47",
+    "iban": "GB71NSJZ09749930972896",
+    "owner_id": "PER-16BE1B42",
+    "owner_type": "person",
+    "balance": 482680.26,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A6C8372F",
+    "iban": "GB84EVHB91307562636897",
+    "owner_id": "COM-7379802D",
+    "owner_type": "company",
+    "balance": 49945.88,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A8C32967",
+    "iban": "GB20XXBW28385786527858",
+    "owner_id": "PER-18B729C2",
+    "owner_type": "person",
+    "balance": 327425.19,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5A9692B0",
+    "iban": "GB44LVYX49733484344375",
+    "owner_id": "PER-C76BA2F6",
+    "owner_type": "person",
+    "balance": 169346.76,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-261A1510",
+    "iban": "GB98PLRZ44198665240415",
+    "owner_id": "PER-809E71A8",
+    "owner_type": "person",
+    "balance": 426185.43,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-B7325776",
+    "iban": "GB09OUIX73384842199330",
+    "owner_id": "PER-3A6CF16D",
+    "owner_type": "person",
+    "balance": 443730.6,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E8296C2C",
+    "iban": "GB92VQHU30165712082677",
+    "owner_id": "COM-7379802D",
+    "owner_type": "company",
+    "balance": 117461.64,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-0A68A58A",
+    "iban": "GB43UGYJ54019380262067",
+    "owner_id": "PER-ADEDC595",
+    "owner_type": "person",
+    "balance": 217042.34,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C28F4A6E",
+    "iban": "GB52FXJB04991547887287",
+    "owner_id": "COM-37D82B82",
+    "owner_type": "company",
+    "balance": 221894.91,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-479350E8",
+    "iban": "GB89IGZD52742054932966",
+    "owner_id": "PER-D9B15AAC",
+    "owner_type": "person",
+    "balance": 398092.12,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": true
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-45D599CB",
+    "iban": "GB80QKCM12275304637454",
+    "owner_id": "PER-ECCB0A72",
+    "owner_type": "person",
+    "balance": 265630.04,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-5D74DB0D",
+    "iban": "GB45SXSA45301742684145",
+    "owner_id": "PER-4215F27A",
+    "owner_type": "person",
+    "balance": 39576.28,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D14F518A",
+    "iban": "GB34THHE72795687833918",
+    "owner_id": "PER-04BDF78B",
+    "owner_type": "person",
+    "balance": 291620.25,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-CBE3A00D",
+    "iban": "GB81OQWL19108839822587",
+    "owner_id": "PER-8F5E8C0A",
+    "owner_type": "person",
+    "balance": 333453.67,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-556167DE",
+    "iban": "GB34DVGW97187072867908",
+    "owner_id": "PER-ADEDC595",
+    "owner_type": "person",
+    "balance": 220920.72,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1BB1960B",
+    "iban": "GB53OVZJ06403910651801",
+    "owner_id": "PER-2F1C4119",
+    "owner_type": "person",
+    "balance": 345187.72,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-81DCD101",
+    "iban": "GB79PBJN22656766182512",
+    "owner_id": "COM-C24BF536",
+    "owner_type": "company",
+    "balance": 426682.4,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F300FBCC",
+    "iban": "GB35RMQE30047868633752",
+    "owner_id": "PER-11C1C099",
+    "owner_type": "person",
+    "balance": 148006.61,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-E4DFB54C",
+    "iban": "GB56IGXY10690331190790",
+    "owner_id": "PER-5CEF20AC",
+    "owner_type": "person",
+    "balance": 197963.29,
+    "currency": "EUR",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C31C1A2D",
+    "iban": "GB98HXBM73830284395995",
+    "owner_id": "PER-44573AA5",
+    "owner_type": "person",
+    "balance": 486804.05,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FB27090F",
+    "iban": "GB15HJEV83644089268705",
+    "owner_id": "COM-E7D60419",
+    "owner_type": "company",
+    "balance": 143168.46,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-2C71C9D0",
+    "iban": "GB17UVMZ85662462873342",
+    "owner_id": "PER-AF6FCBFD",
+    "owner_type": "person",
+    "balance": 95146.98,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-6F7E6382",
+    "iban": "GB66ZOBR66882634351751",
+    "owner_id": "PER-D8DB14BE",
+    "owner_type": "person",
+    "balance": 340459.46,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-97BA65C0",
+    "iban": "GB57RXGB46990139837354",
+    "owner_id": "PER-9C65EC1B",
+    "owner_type": "person",
+    "balance": 19807.34,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-8992724D",
+    "iban": "GB96AGGX17393638546785",
+    "owner_id": "PER-95C944F0",
+    "owner_type": "person",
+    "balance": 45157.67,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-13A1C0B3",
+    "iban": "GB83JILQ77175355609320",
+    "owner_id": "PER-8445295A",
+    "owner_type": "person",
+    "balance": 66166.68,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-A3BEA0B7",
+    "iban": "GB55IRSS64235369378547",
+    "owner_id": "COM-FE8FCEA7",
+    "owner_type": "company",
+    "balance": 456752.14,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FEA25DB3",
+    "iban": "GB40XUXP72522872808010",
+    "owner_id": "PER-88691DD2",
+    "owner_type": "person",
+    "balance": 483695.3,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1616F456",
+    "iban": "GB43YANE31203875099770",
+    "owner_id": "COM-E7D60419",
+    "owner_type": "company",
+    "balance": 234218.86,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-106BFCBA",
+    "iban": "GB78ARRN00848408621182",
+    "owner_id": "PER-F3DE4602",
+    "owner_type": "person",
+    "balance": 338194.23,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-37A8539B",
+    "iban": "GB74HGTQ45461567933410",
+    "owner_id": "PER-809E71A8",
+    "owner_type": "person",
+    "balance": 182950.95,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-286F6288",
+    "iban": "GB94CMMM87002176591803",
+    "owner_id": "PER-18B729C2",
+    "owner_type": "person",
+    "balance": 184355.97,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-4A39B761",
+    "iban": "GB90GWSP40148902503926",
+    "owner_id": "PER-D8DB14BE",
+    "owner_type": "person",
+    "balance": 319310.78,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-BCC28A4D",
+    "iban": "GB72CJFS39685621850163",
+    "owner_id": "PER-3A7C9358",
+    "owner_type": "person",
+    "balance": 309811.48,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-D930D46F",
+    "iban": "GB79CKTY99650477358662",
+    "owner_id": "PER-8445295A",
+    "owner_type": "person",
+    "balance": 31702.2,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-0C0854B1",
+    "iban": "GB69VSVM19431142626551",
+    "owner_id": "PER-8A751D79",
+    "owner_type": "person",
+    "balance": 69974.53,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-1FBF6318",
+    "iban": "GB29CAJO54121267888610",
+    "owner_id": "PER-D9B15AAC",
+    "owner_type": "person",
+    "balance": 117476.54,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-4B8A2BF5",
+    "iban": "GB78CLRC99560466183982",
+    "owner_id": "PER-2130ABEA",
+    "owner_type": "person",
+    "balance": 474695.45,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-F9C9EA72",
+    "iban": "GB89VMFE44472126464715",
+    "owner_id": "PER-7FBBBB44",
+    "owner_type": "person",
+    "balance": 77346.0,
+    "currency": "GBP",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FE758AE3",
+    "iban": "GB70IHXU79937124065965",
+    "owner_id": "PER-1E09C284",
+    "owner_type": "person",
+    "balance": 204117.13,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C71F31D0",
+    "iban": "GB66OKNU92459375265479",
+    "owner_id": "PER-95C944F0",
+    "owner_type": "person",
+    "balance": 222403.46,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-4373A415",
+    "iban": "GB70ZHKM46519398280737",
+    "owner_id": "COM-C991BE89",
+    "owner_type": "company",
+    "balance": 183730.75,
+    "currency": "USD",
+    "dormant": false,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-C9DD5060",
+    "iban": "GB45ZJWC67243426617979",
+    "owner_id": "PER-ECCB0A72",
+    "owner_type": "person",
+    "balance": 484106.62,
+    "currency": "GBP",
+    "dormant": true,
+    "high_risk_flag": false
+  },
+  {
+    "node_type": "Account",
+    "id": "ACC-FEF83A3A",
+    "iban": "GB20MRQW68058911352909",
+    "owner_id": "PER-0451DE10",
+    "owner_type": "person",
+    "balance": 298613.27,
+    "currency": "EUR",
+    "dormant": false,
+    "high_risk_flag": false
+  }
+]

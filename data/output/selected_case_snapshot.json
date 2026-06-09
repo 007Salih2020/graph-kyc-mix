@@ -1,0 +1,95 @@
+{
+  "application": {
+    "id": "69a94068-0168-41e8-9bd4-19bfd070a970",
+    "reference": "KYC-DEMO-CORP-001",
+    "type": "corporate",
+    "status": "pending",
+    "submitted_by": "ops-user@bank.com",
+    "created_at": "2026-04-05 14:44:17",
+    "applicant_name": "ACME SOLUTIONS LTD",
+    "applicant_data": {
+      "company_legal_name": "ACME SOLUTIONS LTD",
+      "registration_number": "12345678",
+      "country_of_incorporation": "GB",
+      "business_address": "1 Business Park, London, EC1A 1BB",
+      "business_postcode": "EC1A1BB",
+      "branch_code": "BR-4001",
+      "teller_id": "teller.corp",
+      "industry_type": "Technology Consulting",
+      "employee_count": 180,
+      "annual_turnover_eur": 24500000,
+      "enterprise_size_classification": "medium",
+      "enterprise_size_standard": "EU Commission Recommendation 2003/361/EC",
+      "enterprise_size_notes": "Derived from 180 employees and annual turnover EUR 24,500,000.00. Balance-sheet total is not collected in this demo.",
+      "trade_registry_record": "Companies House extract ref CH-12345678, registered office London, filing date 2026-02-18",
+      "responsible_manager": {
+        "name": "John Patel",
+        "title": "Managing Director"
+      },
+      "shareholders": [
+        {
+          "name": "Jane Smith",
+          "ownership_percentage": 60,
+          "jurisdiction": "GB",
+          "is_corporate": false
+        },
+        {
+          "name": "Offshore Holdings BV",
+          "ownership_percentage": 40,
+          "jurisdiction": "NL",
+          "is_corporate": true
+        }
+      ],
+      "authorized_signatories": [
+        {
+          "name": "John Patel",
+          "title": "Managing Director",
+          "signing_rule": "sole"
+        },
+        {
+          "name": "Sarah Cole",
+          "title": "Finance Director",
+          "signing_rule": "joint"
+        }
+      ],
+      "beneficial_owners": [
+        {
+          "name": "Jane Smith",
+          "ownership_percentage": 60,
+          "nationality": "GB",
+          "is_corporate": false,
+          "jurisdiction": "GB"
+        },
+        {
+          "name": "Offshore Holdings BV",
+          "ownership_percentage": 40,
+          "nationality": "NL",
+          "is_corporate": true,
+          "jurisdiction": "NL"
+        }
+      ],
+      "ownership_complexity_indicator": "layered"
+    },
+    "documents": []
+  },
+  "decision": null,
+  "overlay": {
+    "focus_nodes": [
+      "CASE-OWNER-69a94068",
+      "CASE-ACC-69a94068",
+      "CASE-APP-69a94068",
+      "BRANCH-BR-4001",
+      "ACC-10B28A27",
+      "ACC-4DE508EC"
+    ],
+    "linked_accounts": [
+      "ACC-10B28A27",
+      "ACC-4DE508EC"
+    ],
+    "typology": "pending_kyc",
+    "review_count": 0,
+    "risk_score": null,
+    "outcome": "PENDING"
+  },
+  "generated_at": "2026-04-05T15:07:25.585951+00:00"
+}

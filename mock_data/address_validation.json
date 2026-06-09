@@ -1,0 +1,32 @@
+{
+  "SW1A1AA": {
+    "normalised": "10 Downing Street, London, SW1A 1AA",
+    "valid": true,
+    "region": "London"
+  },
+  "EC1A1BB": {
+    "normalised": "1 Business Park, London, EC1A 1BB",
+    "valid": true,
+    "region": "London"
+  },
+  "M12AB": {
+    "normalised": "42 Innovation Drive, Manchester, M1 2AB",
+    "valid": true,
+    "region": "Greater Manchester"
+  },
+  "E16RF": {
+    "normalised": "99 Shell Street, London, E1 6RF",
+    "valid": true,
+    "region": "London"
+  },
+  "BS11AA": {
+    "normalised": "15 Harbour View, Bristol, BS1 1AA",
+    "valid": true,
+    "region": "Bristol"
+  },
+  "EH11YZ": {
+    "normalised": "7 Royal Mile, Edinburgh, EH1 1YZ",
+    "valid": true,
+    "region": "Edinburgh"
+  }
+}

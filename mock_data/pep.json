@@ -1,0 +1,38 @@
+[
+  {
+    "id": "PEP-001",
+    "name": "James Thornton",
+    "role": "Member of Parliament",
+    "country": "GB",
+    "category": "DOMESTIC_PEP",
+    "active": true,
+    "notes": "Current serving MP, South constituency"
+  },
+  {
+    "id": "PEP-002",
+    "name": "Maria Santos",
+    "role": "Former Finance Minister",
+    "country": "BR",
+    "category": "FOREIGN_PEP",
+    "active": false,
+    "notes": "Former minister, left office 2021"
+  },
+  {
+    "id": "PEP-003",
+    "name": "Ahmed Al-Rashid",
+    "role": "Ambassador",
+    "country": "AE",
+    "category": "INTERNATIONAL_ORG",
+    "active": true,
+    "notes": "Current diplomatic posting"
+  },
+  {
+    "id": "PEP-004",
+    "name": "Elena Morozova",
+    "role": "Regional Governor",
+    "country": "RU",
+    "category": "FOREIGN_PEP",
+    "active": true,
+    "notes": "Active regional official"
+  }
+]

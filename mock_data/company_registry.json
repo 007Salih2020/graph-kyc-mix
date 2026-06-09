@@ -1,0 +1,42 @@
+{
+  "12345678": {
+    "name": "ACME SOLUTIONS LTD",
+    "registration_number": "12345678",
+    "status": "Active",
+    "incorporation_date": "2015-06-01",
+    "country": "England and Wales",
+    "registered_address": "1 Business Park, London, EC1A 1BB",
+    "sic_codes": ["62020"],
+    "directors": ["Jane Smith", "Robert Jones"]
+  },
+  "98765432": {
+    "name": "GLOBAL TRADE HOLDINGS LTD",
+    "registration_number": "98765432",
+    "status": "Active",
+    "incorporation_date": "2018-03-15",
+    "country": "England and Wales",
+    "registered_address": "99 Shell Street, London, E1 6RF",
+    "sic_codes": ["64999"],
+    "directors": ["Viktor Petrov"]
+  },
+  "11223344": {
+    "name": "SUNRISE VENTURES LTD",
+    "registration_number": "11223344",
+    "status": "Dissolved",
+    "incorporation_date": "2010-01-20",
+    "country": "England and Wales",
+    "registered_address": "Unknown",
+    "sic_codes": ["70100"],
+    "directors": []
+  },
+  "55667788": {
+    "name": "CLEAN TECH INNOVATIONS LTD",
+    "registration_number": "55667788",
+    "status": "Active",
+    "incorporation_date": "2020-09-10",
+    "country": "England and Wales",
+    "registered_address": "42 Innovation Drive, Manchester, M1 2AB",
+    "sic_codes": ["72190"],
+    "directors": ["Alice Green", "Bob White"]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "source": "fallback_snapshot",
+  "source_url": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html",
+  "source_date": "2026-02-13",
+  "call_for_action": [
+    {
+      "name": "Democratic People's Republic of Korea",
+      "country_code": "KP"
+    },
+    {
+      "name": "Iran",
+      "country_code": "IR"
+    },
+    {
+      "name": "Myanmar",
+      "country_code": "MM"
+    }
+  ],
+  "increased_monitoring": [
+    {
+      "name": "Algeria",
+      "country_code": "DZ"
+    },
+    {
+      "name": "Angola",
+      "country_code": "AO"
+    },
+    {
+      "name": "Bolivia",
+      "country_code": "BO"
+    },
+    {
+      "name": "Bulgaria",
+      "country_code": "BG"
+    },
+    {
+      "name": "Cameroon",
+      "country_code": "CM"
+    },
+    {
+      "name": "Côte d'Ivoire",
+      "country_code": "CI"
+    },
+    {
+      "name": "Democratic Republic of Congo",
+      "country_code": "CD"
+    },
+    {
+      "name": "Haiti",
+      "country_code": "HT"
+    },
+    {
+      "name": "Kenya",
+      "country_code": "KE"
+    },
+    {
+      "name": "Kuwait",
+      "country_code": "KW"
+    },
+    {
+      "name": "Lao People's Democratic Republic",
+      "country_code": "LA"
+    },
+    {
+      "name": "Lebanon",
+      "country_code": "LB"
+    },
+    {
+      "name": "Monaco",
+      "country_code": "MC"
+    },
+    {
+      "name": "Namibia",
+      "country_code": "NA"
+    },
+    {
+      "name": "Nepal",
+      "country_code": "NP"
+    },
+    {
+      "name": "Papua New Guinea",
+      "country_code": "PG"
+    },
+    {
+      "name": "South Sudan",
+      "country_code": "SS"
+    },
+    {
+      "name": "Syria",
+      "country_code": "SY"
+    },
+    {
+      "name": "Venezuela",
+      "country_code": "VE"
+    },
+    {
+      "name": "Vietnam",
+      "country_code": "VN"
+    },
+    {
+      "name": "Virgin Islands (UK)",
+      "country_code": "VG"
+    },
+    {
+      "name": "Yemen",
+      "country_code": "YE"
+    }
+  ]
+}

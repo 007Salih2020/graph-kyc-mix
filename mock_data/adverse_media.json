@@ -1,0 +1,38 @@
+[
+  {
+    "id": "AM-001",
+    "subject": "Viktor Petrov",
+    "headline": "Businessman linked to money laundering investigation",
+    "source": "Financial Times (simulated)",
+    "date": "2023-06-15",
+    "severity": "high",
+    "category": "financial_crime"
+  },
+  {
+    "id": "AM-002",
+    "subject": "Rashid Al-Farsi",
+    "headline": "Individual named in sanctions evasion probe",
+    "source": "Reuters (simulated)",
+    "date": "2023-02-10",
+    "severity": "high",
+    "category": "sanctions_evasion"
+  },
+  {
+    "id": "AM-003",
+    "subject": "Global Trade Holdings Ltd",
+    "headline": "Company under investigation for trade finance fraud",
+    "source": "Bloomberg (simulated)",
+    "date": "2023-08-22",
+    "severity": "high",
+    "category": "fraud"
+  },
+  {
+    "id": "AM-004",
+    "subject": "John Smith",
+    "headline": "Director of failed company faces disqualification",
+    "source": "Companies House Gazette (simulated)",
+    "date": "2022-11-05",
+    "severity": "medium",
+    "category": "corporate_misconduct"
+  }
+]
